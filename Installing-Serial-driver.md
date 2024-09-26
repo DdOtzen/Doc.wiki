@@ -1,4 +1,4 @@
-#Install driver for CP2102
+# Installing driver for CP2102
 
 Go to [Silocon Labs cp210x driver download page](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads)
 
